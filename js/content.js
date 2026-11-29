@@ -23,7 +23,7 @@ window.SITE = {
     email: "zetuni000@gmail.com",
     area: "תל אביב ורמת גן",
     hours: "ראשון עד חמישי בין 18:00 ל-21:00, שישי לאורך כל היום",
-    siteUrl: "https://etzel-museum.github.io/gal-zituni/"   // כתובת האתר – משמשת גם לברקוד (tools/qr.html)
+    siteUrl: "https://gal-dog-training.github.io/"   // כתובת האתר – משמשת גם לברקוד (tools/qr.html)
   },
 
   /* ---------- רשתות חברתיות (להשאיר "" אם אין) ---------- */
