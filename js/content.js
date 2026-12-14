@@ -94,9 +94,9 @@ window.SITE = {
       { icon: "shield", title: "איזון", subtitle: "העולם של הכלב", text: "יציבות, שקט פנימי, סדר ושגרה שהכלב יכול להישען עליהם.",
         image: "images/logo-full.jpg", imageAlt: "ציור: כלב עומד יציב על חבית אחרי קפיצה, וגל לידו" },
       { icon: "users",  title: "מנהיגות", subtitle: "התפקיד שלכם", text: "הובלה טבעית, שקטה וברורה. אני מלמד אתכם להיות המוביל שהכלב שלכם צריך.",
-        image: "images/drawing-jump.webp", imageAlt: "ציור: גל מכוון ביד כלב שקופץ אל חבית" },
+        image: "images/drawing-tug.webp", imageAlt: "ציור: גל משחק עם הכלב במשיכת חבל" },
       { icon: "smile",  title: "חוויה", subtitle: "העולם המשותף", text: "תקשורת, שיתוף פעולה וחוויות טובות יחד – בכל טיול ובכל יום.",
-        image: "images/drawing-tug.webp", imageAlt: "ציור: גל משחק עם הכלב במשיכת חבל" }
+        image: "images/drawing-smile.jpg", imageAlt: "ציור: גל מחייך ומניח יד על כלב שיושב על חבית" }
     ],
     link: { label: "לקריאה נוספת על השיטה", url: "https://be-the-way.co.il/" }
   },
