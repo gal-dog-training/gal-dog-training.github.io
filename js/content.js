@@ -193,8 +193,16 @@ window.SITE = {
     navLabel: "",
     title: "מהשטח",
     // { src: "images/dog1.jpg", alt: "תיאור קצר של מה רואים בתמונה" }
-    images: [],
-    draftNote: "להוסיף תמונות מאימונים (לשים בתיקייה images/ ולרשום כאן עם תיאור)."
+    images: [
+      { src: "images/gallery/gal-01.webp", alt: "גל מחייך ליד כלב שיושב על חבית" },
+      { src: "images/gallery/gal-02.webp", alt: "גל מלטף את הכלב שיושב על חבית, והם מביטים זה בזה" },
+      { src: "images/gallery/gal-03.webp", alt: "גל והכלב משחקים במשיכת חבל על הדשא" },
+      { src: "images/gallery/gal-04.webp", alt: "הכלב מזנק מחבית לחבית, וגל מכוון אותו ביד" },
+      { src: "images/gallery/gal-05.webp", alt: "גל מכוון את הכלב לקפוץ אל חבית" },
+      { src: "images/gallery/gal-06.webp", alt: "הכלב נוחת על חבית, וגל מצביע על החבית הבאה" },
+      { src: "images/gallery/gal-07.webp", alt: "הכלב באמצע קפיצה על החבית, וגל מכוון אותו" }
+    ],
+    draftNote: "להוסיף תמונות מאימונים (לשים בתיקייה images/gallery/ ולרשום כאן עם תיאור)."
   },
 
   /* ---------- ביקורות ---------- */

@@ -243,8 +243,11 @@ main:focus { outline: none; }
 .video--empty .placeholder { height: 100%; }
 
 /* גלריה */
-.gallery { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 14px; }
-.gallery img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 14px; }
+/* flex + center, so a short last row sits in the middle instead of hanging on one side */
+.gallery { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; }
+.gallery li { flex: 0 1 calc((100% - 28px) / 3); }
+@media (max-width: 860px) { .gallery li { flex-basis: calc((100% - 14px) / 2); } }
+.gallery img { width: 100%; aspect-ratio: 2 / 3; object-fit: cover; border-radius: 14px; background: var(--white); }
 
 /* ביקורות */
 .reviews { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 22px; }
