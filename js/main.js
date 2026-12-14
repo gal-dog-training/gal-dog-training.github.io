@@ -107,7 +107,7 @@
   R.about = function (d) {
     if (!has(d.paragraphs) && !draft) return '';
     var img = has(d.image)
-      ? '<img class="about__img" src="' + esc(d.image) + '" alt="' + esc(d.imageAlt) + '" loading="lazy">'
+      ? '<img class="about__img' + (d.imageIsDrawing ? ' about__img--drawing' : '') + '" src="' + esc(d.image) + '" alt="' + esc(d.imageAlt) + '" loading="lazy">'
       : (draft ? placeholder('image', 'כאן תופיע תמונה של גל') : '');
     return '<div class="about' + (img ? '' : ' about--noimg') + '">' +
       (img ? '<div class="about__media">' + img + '</div>' : '') +
