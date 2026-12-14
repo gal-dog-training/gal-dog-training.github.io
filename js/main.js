@@ -65,7 +65,10 @@
     return head('method', d) +
       '<div class="prose method__intro">' + (d.paragraphs || []).map(function (p) { return '<p>' + esc(p) + '</p>'; }).join('') + '</div>' +
       '<ul class="cards cards--3">' + (d.items || []).map(function (it) {
-        return '<li class="card">' + (it.icon ? '<span class="card__icon">' + icon(it.icon) + '</span>' : '') +
+        var media = has(it.image)
+          ? '<img class="card__img" src="' + esc(it.image) + '" alt="' + esc(it.imageAlt || '') + '" loading="lazy">'
+          : (it.icon ? '<span class="card__icon">' + icon(it.icon) + '</span>' : '');
+        return '<li class="card' + (has(it.image) ? ' card--img' : '') + '">' + media +
           '<h3 class="card__title">' + esc(it.title) + (has(it.subtitle) ? '<span class="card__sub">' + esc(it.subtitle) + '</span>' : '') + '</h3>' +
           '<p>' + esc(it.text) + '</p></li>';
       }).join('') + '</ul>' +
